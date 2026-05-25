@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/mahel-favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahal | Luxury Heritage Stay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Global Loader -->
+    <div id="global-loader" class="global-loader">
+      <div class="loader-content">
+        <img src="/mahel-logo.png" alt="Mahel Logo" class="loader-logo" />
+        <p class="loader-text subtitle sm">THE BEST EXPERIENCE TAKES TIME...</p>
+        <div class="loader-bar-container">
+          <div id="loader-bar" class="loader-bar"></div>
+        </div>
+        <p id="loader-dynamic-text" class="loader-text subtitle sm" style="color: #cca462; margin-top: 1rem;">Preparing your royal experience...</p>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header class="navbar">
+      <div class="nav-left">
+        <div class="logo">
+          <img src="/mahel-logo.png" alt="Mahel Logo" class="nav-logo" />
+          <span class="heading-royal logo-text">MAHAL</span>
+        </div>
+      </div>
+      <div class="nav-center">
+        <a href="#about">The Journey</a>
+        <a href="#suites">Accommodations</a>
+        <a href="#dining">Gastronomy</a>
+        <a href="#location">Information</a>
+      </div>
+      <div class="nav-right">
+        <button class="book-btn">BOOK NOW</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Scroll Section -->
+      <section id="hero" class="hero-scroll-container">
+        <div class="sticky-canvas-wrapper">
+          <canvas id="hero-canvas"></canvas>
+          <div class="canvas-overlay-gradient"></div>
+          
+          <div class="hero-content" id="hero-text-1">
+            <img src="/mahel-logo.png" alt="Mahel Logo" class="hero-logo" />
+            <h1 class="heading-royal main-title">Mahal</h1>
+            <div class="gold-line"></div>
+            <p class="subtitle">राजसी ठाठ, राजस्थानी एहसास</p>
+          </div>
+          
+          <div class="hero-content hidden" id="hero-text-2">
+            <p class="subtitle sm">ECHOES OF THE MAHARAJAS</p>
+            <h2 class="heading-royal">Where Time Finds Its Pause</h2>
+            <p class="font-calligraphy accent-gold">In Quiet Grandeur</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Content Sections -->
+      <div class="content-sections">
+        <section id="about" class="section-about">
+          <div class="about-container fade-in-up">
+            <p class="subtitle sm accent-gold">EST. 1740 • RESTORED HERITAGE</p>
+            <h2 class="heading-royal">Where the past is <br>
+              <span class="font-calligraphy accent-gold">always present.</span>
+            </h2>
+            <div class="gold-line center"></div>
+            <p class="body-text">
+              For centuries, the Royal Palace has stood as a beacon of regal heritage. Originally built to host the most esteemed maharajas of the golden era, today it opens its majestic doors to those seeking an unparalleled experience in luxury arrayed in timeless tradition.
+            </p>
+          </div>
+        </section>
+
+        <section id="suites" class="section-suites">
+          <div class="section-header fade-in-up">
+            <p class="subtitle sm accent-gold">ACCOMMODATIONS</p>
+            <h2 class="heading-royal">The <span class="font-calligraphy accent-gold">Collection</span></h2>
+            <div class="gold-line center"></div>
+            <p class="body-text header-desc">Discover our unparalleled luxury accommodations, designed to immerse you into the<br>opulent heritage of the royals. Each suite is a sanctuary of refined elegance.</p>
+          </div>
+
+          <div class="suite-list">
+            <article class="suite-item fade-in-up">
+              <div class="suite-image-wrapper">
+                <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1590490359683-658d3d23f972?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="font-calligraphy accent-gold number">01</p>
+                  <h3 class="heading-royal">The Maharaja Suite</h3>
+                </div>
+                <p class="body-text">Panoramic views of the Aravalli range, 24-carat gold leaf detailing, private plunge pool.</p>
+                <div class="suite-meta-minimal">
+                  <span class="suite-size">1,500 SQ FT</span>
+                  <div class="gold-line-inline"></div>
+                  <a href="#" class="reserve-link">RESERVE</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-item reverse fade-in-up">
+              <div class="suite-image-wrapper">
+                <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="font-calligraphy accent-gold number">02</p>
+                  <h3 class="heading-royal">The Mewar Pavilion</h3>
+                </div>
+                <p class="body-text">Colonial-inspired decor with hand-carved marble screens and a private courtyard.</p>
+                <div class="suite-meta-minimal">
+                  <span class="suite-size">850 SQ FT</span>
+                  <div class="gold-line-inline"></div>
+                  <a href="#" class="reserve-link">RESERVE</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-item fade-in-up">
+              <div class="suite-image-wrapper">
+                <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="font-calligraphy accent-gold number">03</p>
+                  <h3 class="heading-royal">The Royal Diwan</h3>
+                </div>
+                <p class="body-text">A sprawling suite with silk-paneled walls, private library, and dedicated butler.</p>
+                <div class="suite-meta-minimal">
+                  <span class="suite-size">1,500 SQ FT</span>
+                  <div class="gold-line-inline"></div>
+                  <a href="#" class="reserve-link">RESERVE</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-item reverse fade-in-up">
+              <div class="suite-image-wrapper">
+                <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="font-calligraphy accent-gold number">04</p>
+                  <h3 class="heading-royal">The Lotus Sanctuary</h3>
+                </div>
+                <p class="body-text">Overlooking the fountain gardens, featuring a traditional step-well bath.</p>
+                <div class="suite-meta-minimal">
+                  <span class="suite-size">900 SQ FT</span>
+                  <div class="gold-line-inline"></div>
+                  <a href="#" class="reserve-link">RESERVE</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="dining" class="section-dining">
+          <div class="section-header fade-in-up">
+            <p class="subtitle sm accent-gold">GASTRONOMY</p>
+            <h2 class="heading-royal">Culinary <span class="font-calligraphy accent-gold">Poetry</span></h2>
+            <div class="gold-line center"></div>
+          </div>
+          
+          <div class="suite-list">
+            <article class="suite-item fade-in-up">
+              <div class="suite-image-wrapper">
+                 <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="subtitle sm accent-gold dining-subtitle">HEIRLOOM FINE DINING</p>
+                  <h3 class="heading-royal">The Darbar Hall</h3>
+                </div>
+                <p class="body-text">Step into an era of silver service and heirloom recipes. Our master chefs recreate the 18th-century royal banquet experience with hand-ground spices and traditional clay-oven techniques.</p>
+                <div class="suite-meta-minimal">
+                  <a href="#" class="view-menu-link">VIEW MENU</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-item reverse fade-in-up">
+              <div class="suite-image-wrapper">
+                 <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="subtitle sm accent-gold dining-subtitle">GARDEN BREAKFAST HALL</p>
+                  <h3 class="heading-royal">The Peacock Pavilion</h3>
+                </div>
+                <p class="body-text">Awaken your senses in an airy sanctuary adorned with hand-painted peacock frescoes. Enjoy an artisanal breakfast while overlooking the lush, symmetrical palace gardens.</p>
+                <div class="suite-meta-minimal">
+                  <a href="#" class="view-menu-link">VIEW MENU</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="suite-item fade-in-up">
+              <div class="suite-image-wrapper">
+                 <div class="suite-image" style="background-image: url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=1200')"></div>
+              </div>
+              <div class="suite-details">
+                <div class="suite-header">
+                  <p class="subtitle sm accent-gold dining-subtitle">AL FRESCO DINING</p>
+                  <h3 class="heading-royal">Jharokha Terrace</h3>
+                </div>
+                <p class="body-text">Dine under the desert stars as the illuminated palace fountains provide a rhythmic backdrop. The Jharokha Terrace offers an unparalleled romantic heritage setting.</p>
+                <div class="suite-meta-minimal">
+                  <a href="#" class="view-menu-link">VIEW MENU</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="location" class="section-location">
+          <div class="section-header fade-in-up">
+            <p class="subtitle sm accent-gold">THE LOCATION</p>
+            <h2 class="heading-royal">Heart of the <span class="font-calligraphy accent-gold">Pink City.</span></h2>
+            <div class="gold-line center"></div>
+          </div>
+          
+          <div class="map-container fade-in-up">
+            <img src="/map-bg.png" class="map-bg" alt="Map of Jaipur">
+            
+            <div class="map-overlays">
+              
+              <!-- Left Info -->
+              <div class="map-info-left">
+                <p class="subtitle sm accent-gold">OFFICIAL RESIDENCE</p>
+                <p class="map-text" style="margin-bottom: 2.5rem;">Palace Road, Jaipur, Rajasthan 302002,<br>India</p>
+                
+                <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 0.3rem;">
+                  <p class="subtitle sm accent-gold" style="margin: 0;">RAILWAY STATION</p>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="var(--color-accent-gold)"><path d="M12 2c-4 0-8 .5-8 4v9.5C4 17.43 5.57 19 7.5 19L6 20.5v.5h12v-.5L16.5 19c1.93 0 3.5-1.57 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17c-.83 0-1.5-.67-1.5-1.5S6.67 14 7.5 14s1.5.67 1.5 1.5S8.33 17 7.5 17zm3.5-7H6V6h5v4zm4 0h-5V6h5v4zm1.5 7c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"></path></svg>
+                </div>
+                <p class="map-text">(2.3 km)</p>
+              </div>
+
+              <!-- Center Pin -->
+              <div class="map-pin-center">
+                <div class="map-marker">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="var(--color-accent-gold)"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"></path></svg>
+                </div>
+                <div class="pin-label-box">
+                  <span class="pin-title">THE ROYAL PALACE</span>
+                  <span class="pin-subtitle">HOTEL</span>
+                </div>
+              </div>
+              
+              <!-- Right Info -->
+              <div class="map-info-right">
+                <p class="map-text" style="color: rgba(10,10,12,0.6); text-transform: uppercase; font-style: normal; font-size: 0.8rem; letter-spacing: 0.1em; margin-bottom: 0.3rem;">HAWA MAHAL ROAD &#10142; <strong style="font-weight: 500; color: var(--color-royal);">HAWA MAHAL</strong></p>
+                <p class="map-text">(1.5 km)</p>
+              </div>
+              
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-bg-text">
+        <div class="marquee-content">
+          MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+          MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; MAHAL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </div>
+      </div>
+      <div class="footer-content">
+        
+        <div class="footer-column footer-logo-col">
+          <img src="/mahel-logo.png" alt="Royal Palace Logo" class="footer-logo" onerror="this.style.display='none'">
+        </div>
+        
+        <div class="footer-column footer-address-col">
+          <p class="subtitle sm accent-gold">THE RESIDENCE</p>
+          <p class="font-calligraphy footer-address accent-gold">Palace Road, Jaipur,<br>Rajasthan 302002,<br>India</p>
+          <p class="footer-contact">+91 141 228 5200<br>CONCIERGE@ROYALPALACE.COM</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4 class="footer-heading">DISCOVER</h4>
+          <ul class="footer-links">
+            <li><a href="#">THE JOURNEY</a></li>
+            <li><a href="#">ACCOMMODATIONS</a></li>
+            <li><a href="#">GASTRONOMY</a></li>
+            <li><a href="#">AMENITIES</a></li>
+            <li><a href="#">INFORMATION</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4 class="footer-heading">LEGAL</h4>
+          <ul class="footer-links">
+            <li><a href="#">PRIVACY POLICY</a></li>
+            <li><a href="#">TERMS OF SERVICE</a></li>
+            <li><a href="#">COOKIE POLICY</a></li>
+          </ul>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 THE ROYAL PALACE. ALL RIGHTS RESERVED.</p>
+        <p>DEVELOPED BY DIGIMIRAI</p>
+      </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="booking-modal-overlay hidden">
+      <div class="atmospheric-fog"></div>
+      <div class="vignette-overlay"></div>
+      <div class="dust-particles"></div>
+      <div class="booking-modal-content">
+        <button class="booking-close-btn" id="booking-close" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="#7a6e61"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
+        </button>
+        
+        <div class="booking-header text-center">
+          <p class="subtitle sm" style="color: #cca462; font-size: 0.75rem; font-weight: 600; margin-bottom: 0.5rem; letter-spacing: 0.15em;">RESERVATIONS</p>
+          <h3 style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 3.2rem; font-weight: 500; color: #1c1c1c; line-height: 1; margin-bottom: 1.2rem; letter-spacing: 0.02em;">A Royal Invitation</h3>
+          <div style="width: 40px; height: 1px; background-color: rgba(204, 164, 98, 0.4); margin: 0 auto 2.5rem auto;"></div>
+        </div>
+
+        <form id="booking-form" class="booking-form minimalist">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>YOUR NAME</label>
+              <input type="text" placeholder="Ex. Lord Byron" class="flat-input" required />
+            </div>
+            
+            <div class="form-group">
+              <label>EMAIL ADDRESS</label>
+              <input type="email" placeholder="Ex. royal@heritage.com" class="flat-input" required />
+            </div>
+            
+            <div class="form-group">
+              <label>CHECK-IN</label>
+              <div class="input-wrapper">
+                <input type="date" class="flat-input" required />
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label>CHECK-OUT</label>
+              <div class="input-wrapper">
+                <input type="date" class="flat-input" required />
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label>SELECTION OF SUITE</label>
+              <select class="flat-input italic-val" required>
+                <option value="The Maharaja Suite">The Maharaja Suite</option>
+                <option value="The Mewar Pavilion">The Mewar Pavilion</option>
+                <option value="The Royal Diwan">The Royal Diwan</option>
+                <option value="The Lotus Sanctuary">The Lotus Sanctuary</option>
+              </select>
+            </div>
+            
+            <div class="form-group guests-group">
+              <div class="mini-group">
+                <label>ADULTS</label>
+                <input type="number" value="2" min="1" class="flat-input italic-val" required />
+              </div>
+              <div class="mini-group">
+                <label>CHILDREN</label>
+                <input type="number" value="0" min="0" class="flat-input italic-val" required />
+              </div>
+            </div>
+          </div>
+          
+          <button type="submit" class="btn-flat-gold">REQUEST AN EXPERIENCE</button>
+        </form>
+
+        <div id="booking-success" style="display: none; padding: 2rem 0 4rem 0; text-align: center;">
+          <div style="display: flex; align-items: flex-end; justify-content: center; gap: 0; margin-bottom: 1.5rem;">
+            <h4 style="font-family: 'Pinyon Script', cursive; font-size: 3.8rem; color: #cca462; margin: 0; font-weight: 400; line-height: 0.8;">Khamma Ghani!</h4>
+            <img src="/rajasthani_man.png" alt="Khamma Ghani" style="height: 110px; object-fit: contain; margin-left: -5px;">
+          </div>
+          <p style="font-family: var(--font-body); font-style: italic; font-size: 1.1rem; color: #7a6e61; margin-bottom: 0.5rem; letter-spacing: 0.02em;">
+            Your request has reached our concierge. We are preparing a welcome fit for royalty.
+          </p>
+          <p style="font-family: var(--font-body); font-style: italic; font-size: 1.1rem; color: #7a6e61; margin: 0; letter-spacing: 0.02em;">
+            We await your presence shortly!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
